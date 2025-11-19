@@ -1,0 +1,42 @@
+# General
+*.log
+*.tmp
+*.swp
+*.bak
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Vivado / Vitis (build outputs)
+*.jou
+*.str
+*.rpt
+*.html
+*.xml
+*.xsa~
+*.zip
+
+*.cache/
+*.hw/
+*.sim/
+*.runs/
+*.data/
+*.srcs/
+*.ip_user_files/
+*.Xil/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
